@@ -1,16 +1,21 @@
-## Hi there 👋
+Welcome to Vaporae
 
-<!--
-**vaporae182/vaporae182** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to the official GitHub profile of **Vaporae**.
 
-Here are some ideas to get you started:
+Vaporae is an online brand based in Dubai, UAE. This profile shares information about the brand, its website, and related online resources.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Official Website
+https://vaporae.com/
+
+📌 About Vaporae
+- Brand: Vaporae
+- Location: Dubai, UAE
+- Website: https://vaporae.com/
+
+🔗 Connect With Us
+Visit our official website to learn more about Vaporae.
+
+Website:** https://vaporae.com/
+
+---
+© Vaporae. All rights reserved.
