@@ -15,7 +15,7 @@ https://vaporae.com/
 🔗 Connect With Us
 Visit our official website to learn more about Vaporae.
 
-Website:** https://vaporae.com/
+Website: https://vaporae.com/
 
 ---
 © Vaporae. All rights reserved.
